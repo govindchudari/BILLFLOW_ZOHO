@@ -207,24 +207,3 @@ pytest
 pytest --cov=. --cov-report=term-missing
 ```
 
----
-
-## 📅 15-Day Build Log
-
-| Day | What Was Built |
-|---|---|
-| 1–2 | Project setup, Flask skeleton, database models |
-| 3–4 | JWT auth (register/login), MinIO integration |
-| 5–6 | File upload/download/delete, storage quota enforcement |
-| 7 | Usage tracking — per-user daily API call and storage logging |
-| 8 | Billing engine — free tier, cost calculation, invoice model |
-| 9 | React frontend — auth pages, responsive navbar, dashboard |
-| 10 | File Manager UI — drag & drop upload, file list, delete modal |
-| 11 | Usage charts (Recharts), billing page, PDF invoice download |
-| 12 | Admin panel — user management, all invoices, role control |
-| 13 | Docker — multi-stage builds, Nginx reverse proxy, Compose |
-| 14 | Celery — automated invoicing, storage alerts, daily digest |
-| 15 | pytest suite, README, polish, demo |
-
----
-

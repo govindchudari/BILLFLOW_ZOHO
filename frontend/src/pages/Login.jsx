@@ -31,8 +31,8 @@ export default function Login() {
     setLoading(true);
     try {
       const res = await authAPI.login(username.trim(), password);
-      const { token, username: uname, user_id, role } = res.data;
-      login({ username: uname, user_id, role}, token);
+      const { token, username: uname, user_id, role, plan } = res.data;
+      login({ username: uname, user_id, role, plan }, token);
       navigate(role === "admin" ? "/admin" : "/dashboard");
     } catch (err) {
       setError(err.response?.data?.error || "Login failed. Please try again.");

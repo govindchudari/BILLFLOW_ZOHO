@@ -64,6 +64,7 @@ def login():
         "username": user.username,
         "user_id": user.id,
         "role":     user.role,
+        "plan":     user.plan,
     }), 200
 
 
